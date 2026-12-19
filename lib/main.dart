@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
 /// Set this to your deployed proxy URL (for example https://gameforge-proxy.fly.dev).
-const String proxyBaseUrl = 'https://YOUR-PROXY-URL';
+const String proxyBaseUrl = 'http://127.0.0.1:8080';
 
 void main() {
   runApp(const GameForgeApp());
