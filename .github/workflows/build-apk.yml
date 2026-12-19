@@ -24,9 +24,14 @@ jobs:
           channel: stable
           cache: true
 
-      # Creates the android/ folder. Existing files such as lib/main.dart and pubspec.yaml are kept.
       - name: Generate Android project
         run: flutter create --org com.gameforge --project-name gameforge --platforms android .
+
+      - name: Allow local proxy and internet access
+        run: |
+          MANIFEST=android/app/src/main/AndroidManifest.xml
+          sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/>\n    <application android:usesCleartextTraffic="true"|' "$MANIFEST"
+          grep -n "INTERNET\|usesCleartextTraffic" "$MANIFEST"
 
       - name: Install packages
         run: flutter pub get
