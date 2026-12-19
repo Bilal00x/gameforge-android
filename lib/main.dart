@@ -51,8 +51,8 @@ class _HomePageState extends State<HomePage> {
           ? 'الخادم يعمل: ${jsonDecode(response.body)['status']}'
           : 'الخادم أعاد الخطأ ${response.statusCode}';
       setState(() => _status = message);
-    } catch (_) {
-      setState(() => _status = 'تعذّر الاتصال بالخادم');
+    } catch (e) {
+      setState(() => _status = 'تعذّر الاتصال: $e');
     } finally {
       if (mounted) setState(() => _loading = false);
     }
