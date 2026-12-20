@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "procedural": [
+    { "kind": "pulse", "target": "orb", "amplitude": 0.15, "frequency": 1.5 },
+    { "kind": "bob", "target": "crystal1", "axis": "y", "amplitude": 0.25, "frequency": 0.5 },
+    { "kind": "bob", "target": "crystal2", "axis": "y", "amplitude": 0.25, "frequency": 0.5 },
+    { "kind": "bob", "target": "crystal3", "axis": "y", "amplitude": 0.25, "frequency": 0.5 },
+    { "kind": "bob", "target": "crystal4", "axis": "y", "amplitude": 0.25, "frequency": 0.5 },
+    { "kind": "bob", "target": "crystal5", "axis": "y", "amplitude": 0.25, "frequency": 0.5 }
+  ]
+}

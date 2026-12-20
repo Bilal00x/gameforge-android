@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "camera": { "mode": "thirdPerson", "distance": 8 },
+  "sky": { "top": "#1d2b4a", "bottom": "#0b0d14" },
+  "light": { "ambient": 0.6, "sunIntensity": 1.2 },
+  "physics": { "gravity": 20, "playerSpeed": 6, "jumpSpeed": 9 },
+  "entities": [
+    { "id": "player", "shape": "box", "role": "player", "position": [0, 1, 0], "size": [1, 1, 1], "color": "#ffcc66" },
+    { "id": "ground", "shape": "box", "role": "ground", "position": [0, -0.5, 0], "size": [40, 1, 40], "color": "#3a5a40" },
+    { "id": "platform1", "shape": "box", "role": "obstacle", "position": [5, 2, 0], "size": [4, 1, 4], "color": "#8899aa" },
+    { "id": "coin1", "shape": "sphere", "role": "collectible", "position": [5, 4, 0], "size": [0.8, 0.8, 0.8], "color": "#ffd700" },
+    { "id": "flag", "shape": "box", "role": "decor", "position": [14, 1, 0], "size": [1, 2, 1], "color": "#ff4466" }
+  ]
+}

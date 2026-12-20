@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "camera": { "mode": "thirdPerson", "distance": 9 },
+  "sky": { "top": "#1f4d3a", "bottom": "#071510" },
+  "light": { "ambient": 0.6, "sunIntensity": 1.1 },
+  "physics": { "gravity": 20, "playerSpeed": 6, "jumpSpeed": 9 },
+  "entities": [
+    { "id": "player", "shape": "box", "role": "player", "position": [0, 1, 0], "size": [1, 1, 1], "color": "#ffdd55" },
+    { "id": "start", "shape": "box", "role": "ground", "position": [4, -0.5, 0], "size": [8, 1, 6], "color": "#5b6b4a" },
+    { "id": "step1", "shape": "box", "role": "obstacle", "position": [11, 0.75, 0], "size": [4, 1.5, 4], "color": "#8a9a7a" },
+    { "id": "step2", "shape": "box", "role": "obstacle", "position": [17, 2.25, 0], "size": [4, 1.5, 4], "color": "#8a9a7a" },
+    { "id": "mover", "shape": "box", "role": "obstacle", "position": [22, 3, 0], "size": [4, 1, 4], "color": "#c4b07a" },
+    { "id": "step3", "shape": "box", "role": "obstacle", "position": [28, 4.25, 0], "size": [4, 1.5, 4], "color": "#8a9a7a" },
+    { "id": "landing", "shape": "box", "role": "ground", "position": [36, -0.5, 0], "size": [12, 1, 6], "color": "#5b6b4a" },
+    { "id": "checkpoint", "shape": "box", "role": "decor", "position": [17, 4, 0], "size": [3, 3, 3], "color": "#66ffcc" },
+    { "id": "goal", "shape": "box", "role": "decor", "position": [38, 1, 0], "size": [1, 2, 1], "color": "#ff4466" }
+  ]
+}

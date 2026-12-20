@@ -10,9 +10,20 @@ dependencies:
   flutter:
     sdk: flutter
   http: ^1.2.2
+  shared_preferences: ^2.2.3
+  webview_flutter: ^4.9.0
+  path_provider: ^2.1.4
+  file_picker: ^8.1.2
 
 dev_dependencies:
-  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/templates/platformer/
+    - assets/templates/racing/
+    - assets/templates/arena/
+    - assets/templates/obstacles/
+    - assets/templates/openworld/

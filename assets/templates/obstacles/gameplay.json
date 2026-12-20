@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "maxHealth": 1,
+  "lives": 3,
+  "goal": "trigger",
+  "triggers": [
+    { "id": "save_point", "target": "checkpoint", "once": true, "actions": [ { "type": "checkpoint" }, { "type": "message", "text": "نقطة حفظ" } ] },
+    { "id": "finish_line", "target": "goal", "actions": [ { "type": "win" } ] }
+  ]
+}

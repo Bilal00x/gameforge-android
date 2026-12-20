@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "procedural": [
+    { "kind": "spin", "target": "coin1", "axis": "y", "speed": 2 },
+    { "kind": "bob", "target": "coin1", "axis": "y", "amplitude": 0.3, "frequency": 0.5 }
+  ]
+}

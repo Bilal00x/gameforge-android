@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "camera": { "mode": "thirdPerson", "distance": 10 },
+  "sky": { "top": "#4a86c8", "bottom": "#c9e3f5" },
+  "light": { "ambient": 0.7, "sunIntensity": 1.4 },
+  "physics": { "gravity": 20, "playerSpeed": 7, "jumpSpeed": 9 },
+  "entities": [
+    { "id": "player", "shape": "box", "role": "player", "position": [0, 1, 0], "size": [1, 1, 1], "color": "#ff8844" },
+    { "id": "meadow", "shape": "box", "role": "ground", "position": [0, -0.5, 0], "size": [80, 1, 80], "color": "#4f8f3f" },
+    { "id": "tree1", "shape": "box", "role": "obstacle", "position": [10, 2, 10], "size": [1, 4, 1], "color": "#6b4a2b" },
+    { "id": "tree2", "shape": "box", "role": "obstacle", "position": [-14, 2, 6], "size": [1, 4, 1], "color": "#6b4a2b" },
+    { "id": "tree3", "shape": "box", "role": "obstacle", "position": [6, 2, -18], "size": [1, 4, 1], "color": "#6b4a2b" },
+    { "id": "tree4", "shape": "box", "role": "obstacle", "position": [-20, 2, -12], "size": [1, 4, 1], "color": "#6b4a2b" },
+    { "id": "tree5", "shape": "box", "role": "obstacle", "position": [22, 2, 14], "size": [1, 4, 1], "color": "#6b4a2b" },
+    { "id": "tree6", "shape": "box", "role": "obstacle", "position": [-6, 2, 20], "size": [1, 4, 1], "color": "#6b4a2b" },
+    { "id": "coin1", "shape": "sphere", "role": "collectible", "position": [8, 1, 4], "size": [0.8, 0.8, 0.8], "color": "#ffd700" },
+    { "id": "coin2", "shape": "sphere", "role": "collectible", "position": [-10, 1, -3], "size": [0.8, 0.8, 0.8], "color": "#ffd700" },
+    { "id": "coin3", "shape": "sphere", "role": "collectible", "position": [15, 1, -10], "size": [0.8, 0.8, 0.8], "color": "#ffd700" },
+    { "id": "coin4", "shape": "sphere", "role": "collectible", "position": [-18, 1, 15], "size": [0.8, 0.8, 0.8], "color": "#ffd700" },
+    { "id": "coin5", "shape": "sphere", "role": "collectible", "position": [25, 1, -6], "size": [0.8, 0.8, 0.8], "color": "#ffd700" },
+    { "id": "coin6", "shape": "sphere", "role": "collectible", "position": [0, 1, -25], "size": [0.8, 0.8, 0.8], "color": "#ffd700" }
+  ]
+}

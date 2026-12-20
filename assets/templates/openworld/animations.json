@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "procedural": [
+    { "kind": "spin", "target": "coin1", "axis": "y", "speed": 2 },
+    { "kind": "spin", "target": "coin2", "axis": "y", "speed": 2 },
+    { "kind": "spin", "target": "coin3", "axis": "y", "speed": 2 },
+    { "kind": "spin", "target": "coin4", "axis": "y", "speed": 2 },
+    { "kind": "spin", "target": "coin5", "axis": "y", "speed": 2 },
+    { "kind": "spin", "target": "coin6", "axis": "y", "speed": 2 }
+  ]
+}

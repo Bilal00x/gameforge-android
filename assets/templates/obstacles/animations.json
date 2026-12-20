@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "procedural": [
+    { "kind": "bob", "target": "mover", "axis": "y", "amplitude": 1.0, "frequency": 0.2 }
+  ]
+}

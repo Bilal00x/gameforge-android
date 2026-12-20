@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "camera": { "mode": "thirdPerson", "distance": 12 },
+  "sky": { "top": "#2a1b3d", "bottom": "#0a0612" },
+  "light": { "ambient": 0.5, "sunIntensity": 1.0 },
+  "physics": { "gravity": 20, "playerSpeed": 7, "jumpSpeed": 9 },
+  "entities": [
+    { "id": "player", "shape": "box", "role": "player", "position": [0, 1, 0], "size": [1, 1, 1], "color": "#66ccff" },
+    { "id": "floor", "shape": "box", "role": "ground", "position": [0, -0.5, 0], "size": [30, 1, 30], "color": "#2f2a3a" },
+    { "id": "crystal1", "shape": "sphere", "role": "collectible", "position": [-8, 1, -8], "size": [0.8, 0.8, 0.8], "color": "#aa66ff" },
+    { "id": "crystal2", "shape": "sphere", "role": "collectible", "position": [8, 1, -8], "size": [0.8, 0.8, 0.8], "color": "#aa66ff" },
+    { "id": "crystal3", "shape": "sphere", "role": "collectible", "position": [-8, 1, 8], "size": [0.8, 0.8, 0.8], "color": "#aa66ff" },
+    { "id": "crystal4", "shape": "sphere", "role": "collectible", "position": [8, 1, 8], "size": [0.8, 0.8, 0.8], "color": "#aa66ff" },
+    { "id": "crystal5", "shape": "sphere", "role": "collectible", "position": [0, 1, -12], "size": [0.8, 0.8, 0.8], "color": "#aa66ff" },
+    { "id": "slime1", "shape": "box", "role": "decor", "position": [-10, 1, 0], "size": [1, 1, 1], "color": "#33dd66" },
+    { "id": "slime2", "shape": "box", "role": "decor", "position": [10, 1, 0], "size": [1, 1, 1], "color": "#33dd66" },
+    { "id": "orb", "shape": "sphere", "role": "decor", "position": [0, 1, 8], "size": [0.9, 0.9, 0.9], "color": "#ffffff" }
+  ]
+}

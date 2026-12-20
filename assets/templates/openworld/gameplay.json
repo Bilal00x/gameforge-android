@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "maxHealth": 3,
+  "lives": 1,
+  "goal": "collectAll",
+  "collectibles": [
+    { "target": "coin1", "value": 10 },
+    { "target": "coin2", "value": 10 },
+    { "target": "coin3", "value": 10 },
+    { "target": "coin4", "value": 10 },
+    { "target": "coin5", "value": 10 },
+    { "target": "coin6", "value": 10 }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "maxHealth": 1,
+  "lives": 1,
+  "timeLimit": 60,
+  "goal": "either",
+  "collectibles": [
+    { "target": "coin1", "value": 10 },
+    { "target": "coin2", "value": 10 },
+    { "target": "coin3", "value": 10 }
+  ],
+  "powerups": [ { "target": "boost", "kind": "speed", "seconds": 5, "multiplier": 1.8 } ],
+  "triggers": [ { "id": "finish_line", "target": "finish", "actions": [ { "type": "win" } ] } ]
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "maxHealth": 3,
+  "lives": 2,
+  "invulnerableSeconds": 1.5,
+  "timeLimit": 90,
+  "goal": "collectAll",
+  "enemies": [
+    { "target": "slime1", "damage": 1, "speed": 3, "aggroRange": 7, "leash": 14, "patrol": [[-10, 1, 0], [-10, 1, 10]] },
+    { "target": "slime2", "damage": 1, "speed": 3, "aggroRange": 7, "leash": 14, "patrol": [[10, 1, 0], [10, 1, -10]] }
+  ],
+  "collectibles": [
+    { "target": "crystal1", "value": 10 },
+    { "target": "crystal2", "value": 10 },
+    { "target": "crystal3", "value": 10 },
+    { "target": "crystal4", "value": 10 },
+    { "target": "crystal5", "value": 20 }
+  ],
+  "powerups": [ { "target": "orb", "kind": "shield", "seconds": 6 } ]
+}

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "maxHealth": 3,
+  "lives": 1,
+  "goal": "trigger",
+  "collectibles": [ { "target": "coin1", "value": 10 } ],
+  "triggers": [ { "id": "finish", "target": "flag", "actions": [ { "type": "win" } ] } ]
+}
