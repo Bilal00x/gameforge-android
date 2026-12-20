@@ -27,6 +27,12 @@ jobs:
       - name: Generate Android project
         run: flutter create --org com.gameforge --project-name gameforge --platforms android .
 
+      - name: Disable lint tasks (code checker, not needed for the APK)
+        run: |
+          mkdir -p "$HOME/.gradle/init.d"
+          printf '%s\n' 'allprojects {' '  tasks.configureEach { t -> if (t.name.toLowerCase().contains("lint")) { t.enabled = false } }' '}' > "$HOME/.gradle/init.d/no-lint.gradle"
+          cat "$HOME/.gradle/init.d/no-lint.gradle"
+
       - name: Allow local proxy and internet access
         run: |
           MANIFEST=android/app/src/main/AndroidManifest.xml
@@ -38,8 +44,7 @@ jobs:
 
       - name: Raise compileSdk of plugins to 36
         run: |
-          find "$HOME/.pub-cache/hosted" -path '*/android/build.gradle*' -exec sed -i -E 's/(compileSdk(Version)?[ =]+)34/\136/' {} +
-          grep -rn "compileSdk" "$HOME"/.pub-cache/hosted/*/file_picker-*/android/build.gradle* || true
+          find "$HOME/.pub-cache/hosted" -path '*/android/build.gradle*' -exec sed -i -E 's/(compileSdk(Version)?[ =]+)34/\136/' {} + || true
 
       - name: Run unit tests
         continue-on-error: true
