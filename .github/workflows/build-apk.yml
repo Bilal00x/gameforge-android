@@ -27,33 +27,6 @@ jobs:
       - name: Generate Android project
         run: flutter create --org com.gameforge --project-name gameforge --platforms android .
 
-      - name: Raise compileSdk for all plugins
-        run: |
-          if [ -f android/build.gradle.kts ]; then
-            F=android/build.gradle.kts
-            { cat <<'GRADLE'
-          subprojects {
-              plugins.withId("com.android.library") {
-                  extensions.configure<com.android.build.gradle.LibraryExtension> {
-                      compileSdk = 36
-                  }
-              }
-          }
-          GRADLE
-              cat "$F"; } > "$F.tmp" && mv "$F.tmp" "$F"
-          else
-            F=android/build.gradle
-            { cat <<'GRADLE'
-          subprojects {
-              plugins.withId('com.android.library') {
-                  android.compileSdkVersion 36
-              }
-          }
-          GRADLE
-              cat "$F"; } > "$F.tmp" && mv "$F.tmp" "$F"
-          fi
-          head -5 "$F"
-
       - name: Allow local proxy and internet access
         run: |
           MANIFEST=android/app/src/main/AndroidManifest.xml
@@ -62,6 +35,11 @@ jobs:
 
       - name: Install packages
         run: flutter pub get
+
+      - name: Raise compileSdk of plugins to 36
+        run: |
+          find "$HOME/.pub-cache/hosted" -path '*/android/build.gradle*' -exec sed -i -E 's/(compileSdk(Version)?[ =]+)34/\136/' {} +
+          grep -rn "compileSdk" "$HOME"/.pub-cache/hosted/*/file_picker-*/android/build.gradle* || true
 
       - name: Run unit tests
         continue-on-error: true
