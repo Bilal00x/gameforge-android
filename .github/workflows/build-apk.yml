@@ -30,29 +30,29 @@ jobs:
       - name: Raise compileSdk for all plugins
         run: |
           if [ -f android/build.gradle.kts ]; then
-            cat >> android/build.gradle.kts <<'GRADLE'
-
+            F=android/build.gradle.kts
+            { cat <<'GRADLE'
           subprojects {
-              afterEvaluate {
-                  val androidExt = extensions.findByName("android")
-                  if (androidExt is com.android.build.gradle.BaseExtension) {
-                      androidExt.compileSdkVersion(36)
+              plugins.withId("com.android.library") {
+                  extensions.configure<com.android.build.gradle.LibraryExtension> {
+                      compileSdk = 36
                   }
               }
           }
           GRADLE
+              cat "$F"; } > "$F.tmp" && mv "$F.tmp" "$F"
           else
-            cat >> android/build.gradle <<'GRADLE'
-
+            F=android/build.gradle
+            { cat <<'GRADLE'
           subprojects {
-              afterEvaluate { p ->
-                  if (p.hasProperty('android')) {
-                      p.android.compileSdkVersion 36
-                  }
+              plugins.withId('com.android.library') {
+                  android.compileSdkVersion 36
               }
           }
           GRADLE
+              cat "$F"; } > "$F.tmp" && mv "$F.tmp" "$F"
           fi
+          head -5 "$F"
 
       - name: Allow local proxy and internet access
         run: |
