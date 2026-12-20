@@ -27,6 +27,33 @@ jobs:
       - name: Generate Android project
         run: flutter create --org com.gameforge --project-name gameforge --platforms android .
 
+      - name: Raise compileSdk for all plugins
+        run: |
+          if [ -f android/build.gradle.kts ]; then
+            cat >> android/build.gradle.kts <<'GRADLE'
+
+          subprojects {
+              afterEvaluate {
+                  val androidExt = extensions.findByName("android")
+                  if (androidExt is com.android.build.gradle.BaseExtension) {
+                      androidExt.compileSdkVersion(36)
+                  }
+              }
+          }
+          GRADLE
+          else
+            cat >> android/build.gradle <<'GRADLE'
+
+          subprojects {
+              afterEvaluate { p ->
+                  if (p.hasProperty('android')) {
+                      p.android.compileSdkVersion 36
+                  }
+              }
+          }
+          GRADLE
+          fi
+
       - name: Allow local proxy and internet access
         run: |
           MANIFEST=android/app/src/main/AndroidManifest.xml
